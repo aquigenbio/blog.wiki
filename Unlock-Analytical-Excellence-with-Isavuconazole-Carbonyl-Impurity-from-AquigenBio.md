@@ -63,7 +63,7 @@ The impurity can be referenced against pharmacopeial standards such as USP or EP
 
 **(c) Quality Control Support:**
 
-By serving as a high-purity reference standard, AquigenBio’s Isavuconazole Carbonyl Impurity facilitates robust quality control (QC) procedures, enabling consistent and reproducible results across a variety of analytical methods.[1](https://aquigenbio.com/product/isavuconazole-carbonyl-impurity/)
+By serving as a high-purity reference standard, AquigenBio’s Isavuconazole Carbonyl Impurity facilitates robust quality control (QC) procedures, enabling consistent and reproducible results across a variety of analytical methods.
 
 **(d) Regulatory Readiness:**
 

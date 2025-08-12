@@ -1,4 +1,4 @@
-**Understanding Carprofen Impurity 2: A Crucial Aspect of Pharmaceutical Quality Control**
+## Understanding Carprofen Impurity 2: A Crucial Aspect of Pharmaceutical Quality Control
 
 Carprofen is a widely used nonsteroidal anti-inflammatory drug (NSAID), primarily prescribed for pain and inflammation management in veterinary medicine. While its therapeutic benefits are well-documented, the presence of impurities in pharmaceutical formulations can impact drug safety and efficacy. One such impurity is Carprofen Impurity 2, an essential consideration in quality control and regulatory compliance.
 
